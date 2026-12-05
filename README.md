@@ -1,1 +1,1 @@
-# medical-bot-using-gemini-api-key
+Botoknak is kuka lett itt én örökségembe nem lesznek botok
